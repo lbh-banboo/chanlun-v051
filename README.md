@@ -17,6 +17,8 @@
 
 </div>
 
+> 我的其它项目：[ontology-kb](https://github.com/lbh-banboo/ontology-kb) · [skillhub](https://github.com/lbh-banboo/skillhub) · [interview-prompt-board](https://github.com/lbh-banboo/interview-prompt-board) · [tuwen-content-studio](https://github.com/lbh-banboo/tuwen-content-studio)
+
 ![自检全绿 + 扫描输出](docs/assets/scan-output.png)
 
 > **仅供研究，不构成投资建议；所有成交都是纸面记账，没有券商接口，不会下真单。**
